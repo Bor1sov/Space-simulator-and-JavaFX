@@ -85,15 +85,7 @@ public class Spaceship implements Damageable {
         }
     }
     public String getStatus(){
-//        System.out.println(status.getDescription());
-//        System.out.println("=============== Информация по выбранному кораблю ===============");
-//        System.out.println("                Название: " + shipName);
-//        System.out.println("                Броня: " + currentHullStrength);
-//        System.out.println("                Энергия: " + currentEnergy + "/" + maxEnergy);
-//        System.out.println("                Базовый урон: " + baseAttack);
-//        System.out.println("                " + status.getDescription());
-//        System.out.println("================================================================");
-        String information = status.getDescription() +
+        return status.getDescription() +
                 "\n=============== Информация по выбранному кораблю ===============" +
                 "\n                Название: " + shipName +
                 "\n                Броня: " + currentHullStrength +
@@ -101,6 +93,5 @@ public class Spaceship implements Damageable {
                 "\n                Базовый урон: " + baseAttack +
                 "\n                " + status.getDescription() +
                 "\n================================================================";
-        return information;
     }
 }
