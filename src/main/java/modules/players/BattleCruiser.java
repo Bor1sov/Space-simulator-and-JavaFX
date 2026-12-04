@@ -28,8 +28,8 @@ public class BattleCruiser extends Spaceship{
         }
     }
     @Override
-    public void getStatus(){
+    public String getStatus(){
         super.getStatus();
-        System.out.println("                Остаток щита: " + shieldPower);
+        return "                Остаток щита: " + shieldPower;
     }
 }
